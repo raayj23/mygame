@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://21g55rd0ell"]
+
+[ext_resource type="Texture2D" uid="uid://cktm1xs273sxn" path="res://assets/parallax background/plx-1.png" id="1_w68nc"]
+[ext_resource type="Texture2D" uid="uid://m2k7qly3gbe" path="res://assets/parallax background/plx-2.png" id="2_bf1jy"]
+[ext_resource type="Texture2D" uid="uid://bfn8paqkmp4kt" path="res://assets/parallax background/plx-3.png" id="3_r6ch1"]
+[ext_resource type="Texture2D" uid="uid://cl6u2w0dkbhsa" path="res://assets/parallax background/plx-4.png" id="4_4la4c"]
+[ext_resource type="Texture2D" uid="uid://rmaq3sagavty" path="res://assets/parallax background/plx-5.png" id="5_j28yk"]
+
+[node name="BG" type="Node2D"]
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.6, 1)
+repeat_size = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D"]
+scale = Vector2(3, 3)
+texture = ExtResource("1_w68nc")
+centered = false
+
+[node name="ParallaxLayer" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.6, 1)
+repeat_size = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
+scale = Vector2(3, 3)
+texture = ExtResource("2_bf1jy")
+centered = false
+
+[node name="ParallaxLayer2" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.7, 1)
+repeat_size = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2"]
+scale = Vector2(3, 3)
+texture = ExtResource("3_r6ch1")
+centered = false
+
+[node name="ParallaxLayer3" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.8, 1)
+repeat_size = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3"]
+scale = Vector2(3, 3)
+texture = ExtResource("4_4la4c")
+centered = false
+
+[node name="ParallaxLayer4" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.9, 1)
+repeat_size = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4"]
+scale = Vector2(3, 3)
+texture = ExtResource("5_j28yk")
+centered = false

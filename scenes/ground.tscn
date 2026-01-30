@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmmme0moscw46"]
+
+[ext_resource type="Texture2D" uid="uid://byhb1xoexswej" path="res://assets/parallax background/jungle tileset.png" id="1_pybca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mi8v4"]
+size = Vector2(2321, 87)
+
+[node name="Ground" type="StaticBody2D"]
+texture_filter = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 552)
+scale = Vector2(14.515722, 2.9374995)
+texture = ExtResource("1_pybca")
+centered = false
+region_enabled = true
+region_rect = Rect2(16.420822, 224.06242, 159.89964, 32.000076)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1160.5, 601.5)
+shape = SubResource("RectangleShape2D_mi8v4")

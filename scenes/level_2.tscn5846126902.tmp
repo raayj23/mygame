@@ -1,0 +1,31 @@
+[gd_scene load_steps=7 format=3 uid="uid://cfgqci3jgpgrt"]
+
+[ext_resource type="PackedScene" uid="uid://bat7gwabsmkjo" path="res://scenes/bg_2.tscn" id="1_3bmlt"]
+[ext_resource type="Script" uid="uid://d0jtbv80i8cgv" path="res://scripts/level_2.gd" id="1_b4j7a"]
+[ext_resource type="PackedScene" uid="uid://cme2x4jaynejy" path="res://scenes/player.tscn" id="2_eqxsl"]
+[ext_resource type="PackedScene" uid="uid://cj6bswgy13vg1" path="res://scenes/hud.tscn" id="3_b4j7a"]
+[ext_resource type="PackedScene" uid="uid://cqo76a11yoeem" path="res://scenes/ground_2.tscn" id="3_wo48x"]
+[ext_resource type="PackedScene" uid="uid://d2s4j1ujywuxq" path="res://scenes/game_over.tscn" id="4_wo48x"]
+
+[node name="Level2" type="Node2D"]
+script = ExtResource("1_b4j7a")
+
+[node name="bg2" parent="." instance=ExtResource("1_3bmlt")]
+
+[node name="Ground2" parent="." instance=ExtResource("3_wo48x")]
+
+[node name="Player" parent="." instance=ExtResource("2_eqxsl")]
+position = Vector2(136, 481)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(4744, 3073)
+scale = Vector2(8, 8)
+limit_left = 0
+limit_top = 0
+limit_right = 1152
+limit_bottom = 648
+
+[node name="HUD" parent="." instance=ExtResource("3_b4j7a")]
+
+[node name="GameOver" parent="." instance=ExtResource("4_wo48x")]
+process_mode = 2

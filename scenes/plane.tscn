@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://dy1lxw8wl51th"]
+
+[ext_resource type="Script" uid="uid://ciu4buuobhlnc" path="res://scripts/plane.gd" id="1_206p1"]
+[ext_resource type="Texture2D" uid="uid://b3v5ppfr04140" path="res://assets/obstacles/plane_2_blue.png" id="1_dt3pm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_206p1"]
+size = Vector2(148, 62)
+
+[node name="plane" type="Area2D"]
+script = ExtResource("1_206p1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0.9998169, -1.5258789e-05)
+scale = Vector2(0.15, 0.164)
+texture = ExtResource("1_dt3pm")
+centered = false
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(77, 61)
+shape = SubResource("RectangleShape2D_206p1")
