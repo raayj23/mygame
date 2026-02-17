@@ -24,6 +24,7 @@ func _physics_process(delta):
 			
 			if Input.is_action_pressed("ui_accept") or Input.is_action_just_pressed("ui_text_caret_up"):
 				velocity.y = JUMP_SPEED
+				$JumpSound.play()
 			elif Input.is_action_pressed("ui_down"):
 				$AnimatedSprite2D.play("duck")
 				$RunCol.disabled = true

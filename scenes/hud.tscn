@@ -36,6 +36,17 @@ text = "SCORE: "
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="CherryLabel" type="Label" parent="."]
+offset_top = 39.0
+offset_right = 200.0
+offset_bottom = 75.0
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 35
+text = "CHERRIES: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="HighScoreLabel" type="Label" parent="."]
 anchors_preset = 1
 anchor_left = 1.0
