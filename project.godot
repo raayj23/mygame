@@ -15,9 +15,13 @@ run/main_scene="uid://ce1iqt0ywqlnr"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="res://assets/sfx/default_bus_layout.tres"
+
 [autoload]
 
-GameManager="*res://GameManager.gd"
+GameManager="*res://scripts/GameManager.gd"
 
 [rendering]
 
